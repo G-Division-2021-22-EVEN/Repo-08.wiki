@@ -23,3 +23,65 @@
 </div><br /></b><!--EndFragment-->
 </body>
 </html>
+#CONSTRAINTS:
+
+
+1.The height of the flower should be 30cm.
+
+2.The weight of the flower should be 2kg.
+
+3.It should work 12hours for one day.
+
+4.We want to use LED bulbs for electronic flowers.
+
+5.The budget should be 5000.
+
+
+
+#**Problem Definition 1.1:**
+
+
+#**Problem Definition 1.1:**
+
+The height of the electronic flower should be 30cm and weight of the flower should be nearly 2kg. It should work at least 12hours per day and we want to use LED bulb for electronic flower. The budget should be 5000 rs.
+
+
+#**OBJECTIVES:**
+
+1.It should be controlled automatically.
+
+2.It should look aesthetically pleasing.
+
+3.The flower should be portable.
+
+4.The flower should be used as home appliances.
+
+
+#**Problem definition 1.2:**
+
+We need to design an electronic flower and it should look aesthetically pleasing. It should be portable and it should be automatically controlled. It should be used for home appliances.
+
+
+#**FUNCTIONS:**
+
+1.The sensor should be installed.
+
+2.It should have battery backup.
+
+3.It should have the motion of the flower.
+
+4.the flower should greet when it blooms.
+
+5.The speed of the petals should be controlled.
+
+
+
+#**Problem Definition 1.3:**
+
+The main function of electronic flower movement of petals and swaying of stem. It should sense the person and geet. When the flower is made to bloom it should play music and the speed of the petals should be controlled. It should have a battery backup.
+
+
+
+#**Problem Definition 1.4:**
+
+We need to design an electronic flower, whose height is 30cm and weight of the flower should be nearly 2kg. The main function of electronic flower is movement petals and swaing of stem. It should sense the person and greet. The budget should be 5000. It should work at least 12 hours per day. It should look aesthetically pleasing and also,it should play music when it is made to bloom. It should be automatically controlled and it should have battery backup. It should be portable and used for home appliances.
